@@ -23,17 +23,17 @@ Full TDD development cycle from planning through verified implementation. Reads/
      - `PATTERNS.md` — established code patterns (stays in context for planning)
      - `CC.md` — Node.js / TypeScript clean code rules (stays in context for planning and implementation)
 
-2. **Run /plan-x.** Invoke the plan-x skill with the task description. This handles:
+2. **Run /plan-deep.** Invoke the plan-deep skill with the task description. This handles:
    - Launching Codex planning in background
    - Interactive plan mode with the user
    - Merging Codex additions into the approved plan
-   - Skeptic review via /plan-review
+   - Skeptic review via /plan-skeptic
 
    DECISIONS.md and PATTERNS.md are already in context from step 1. When formulating the plan:
    - Reference relevant decisions — the plan must not contradict prior decisions without explicitly revisiting them.
    - Reference applicable patterns — the plan should reuse established patterns rather than inventing new approaches.
 
-3. Wait for /plan-x to complete (plan approved, reviewed, and finalized) before continuing.
+3. Wait for /plan-deep to complete (plan approved, reviewed, and finalized) before continuing.
 
 ### Phase 2 — Record Decisions & Session State
 
